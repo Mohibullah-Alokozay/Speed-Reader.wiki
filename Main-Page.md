@@ -17,4 +17,4 @@ Select Your favorite book <br><br>
 Now all features is available<br><br>
 # c) Responsive
 My webapp in mobile platform looks like ...<br><br>
-<img src="https://github.com/Mohibullah-Alokozay/Speed-Reader/blob/main/wikiImg/Responsive%20State.png"><br>
+<img src="https://github.com/Mohibullah-Alokozay/Speed-Reader/blob/main/wikiImg/Resposive%20State.png"><br>
